@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "jsx": "react",
+    "lib": ["esnext"],
+    "module": "esnext",
+    "moduleResolution": "node",
+    "noEmit": true,
+    "isolatedModules": true,
+    "target": "esnext",
+    "allowJs": true,
+    "skipLibCheck": true
+  },
+  "extends": "expo/tsconfig.base"
+}
